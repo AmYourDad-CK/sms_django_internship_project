@@ -1,0 +1,1 @@
+# sms_django_internship_project
